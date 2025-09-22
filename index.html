@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPMB SMK Muhammadiyah 2 Cileungsi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    /* Parallax background */
+    .parallax {
+      background-image: url('https://source.unsplash.com/1600x900/?school,classroom'); /* ganti pake foto sekolah lu */
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Floating animation */
+    .float {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translatey(0px); }
+      50% { transform: translatey(-20px); }
+      100% { transform: translatey(0px); }
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-500">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-teal-700 dark:bg-gray-800 text-white shadow-md z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-3">
+      <h1 class="text-xl font-bold">SPMB</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#beranda" class="hover:text-yellow-400">Beranda</a></li>
+        <li><a href="#alur" class="hover:text-yellow-400">Alur Pendaftaran</a></li>
+        <li><a href="#skema" class="hover:text-yellow-400">Skema</a></li>
+        <li><a href="#biaya" class="hover:text-yellow-400">Biaya</a></li>
+        <li><a href="#kontak" class="hover:text-yellow-400">Kontak</a></li>
+      </ul>
+      <!-- Dark mode toggle -->
+      <button id="themeToggle" class="ml-6 p-2 rounded-full bg-yellow-400 text-black hover:bg-yellow-500 transition">
+        🌙
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section (Parallax) -->
+  <section id="beranda" class="h-screen flex flex-col justify-center items-center text-center text-white px-4 parallax relative">
+    <div class="bg-black bg-opacity-50 absolute inset-0"></div> <!-- overlay -->
+    <div class="relative z-10">
+      <h2 data-aos="fade-down" class="text-6xl font-extrabold mb-6">SPMB</h2>
+      <p data-aos="fade-up" class="text-xl mb-6">Sistem Penerimaan Murid Baru <br> SMK Muhammadiyah 2 Cileungsi</p>
+      <div class="flex space-x-4 justify-center">
+        <a href="#daftar" class="px-6 py-3 bg-yellow-400 text-black font-bold rounded-lg shadow hover:bg-yellow-500 transition-transform transform hover:scale-105">Daftar Sekarang</a>
+        <a href="#" class="px-6 py-3 border border-white rounded-lg hover:bg-white hover:text-teal-600 transition">Unduh Brosur</a>
+      </div>
+    </div>
+    <!-- Gambar siswa floating -->
+    <img src="https://source.unsplash.com/400x600/?student,smile" alt="Siswa"
+         class="absolute bottom-0 right-10 w-60 float z-10 hidden md:block">
+  </section>
+
+  <!-- Alur Pendaftaran -->
+  <section id="alur" class="py-16 bg-white dark:bg-gray-800">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-10" data-aos="zoom-in">Alur Pendaftaran</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div data-aos="fade-right" class="p-6 bg-teal-100 dark:bg-teal-900 rounded-lg shadow hover:scale-105 transition">
+          <h4 class="font-bold mb-4">Pendaftaran Online</h4>
+          <ol class="list-decimal list-inside space-y-2">
+            <li>Daftar & buat akun</li>
+            <li>Pembayaran via transfer</li>
+            <li>Tes online</li>
+            <li>Isi formulir</li>
+            <li>Wawancara & Baca Al-Qur’an</li>
+            <li>Pengumuman & daftar ulang</li>
+          </ol>
+        </div>
+        <div data-aos="fade-left" class="p-6 bg-yellow-100 dark:bg-yellow-700 rounded-lg shadow hover:scale-105 transition">
+          <h4 class="font-bold mb-4">Pendaftaran Offline</h4>
+          <ol class="list-decimal list-inside space-y-2">
+            <li>Datang ke sekolah, beli formulir</li>
+            <li>Pembayaran langsung</li>
+            <li>Tes online</li>
+            <li>Isi formulir</li>
+            <li>Wawancara & Baca Al-Qur’an</li>
+            <li>Pengumuman & daftar ulang</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skema Pendaftaran -->
+  <section id="skema" class="py-16 bg-gray-50 dark:bg-gray-900">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-10" data-aos="fade-up">Skema Pendaftaran</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 bg-white dark:bg-gray-800 shadow-lg rounded-lg hover:shadow-2xl transition" data-aos="flip-left">
+          <h4 class="font-bold mb-2">Gelombang 1 Tahap 1</h4>
+          <p>Pendaftaran: 01 Okt – 30 Jan</p>
+          <p>Wawancara: 31 Jan</p>
+          <p>Pengumuman: 4 Feb</p>
+          <p>Daftar Ulang: 5 – 14 Feb</p>
+        </div>
+        <div class="p-6 bg-white dark:bg-gray-800 shadow-lg rounded-lg hover:shadow-2xl transition" data-aos="flip-left">
+          <h4 class="font-bold mb-2">Gelombang 1 Tahap 2</h4>
+          <p>Pendaftaran: 31 Jan – 3 Apr</p>
+          <p>Wawancara: 4 Apr</p>
+          <p>Pengumuman: 8 Apr</p>
+          <p>Daftar Ulang: 9 – 18 Apr</p>
+        </div>
+        <div class="p-6 bg-white dark:bg-gray-800 shadow-lg rounded-lg hover:shadow-2xl transition" data-aos="flip-left">
+          <h4 class="font-bold mb-2">Gelombang 2</h4>
+          <p>Pendaftaran: 4 Apr – 12 Jun</p>
+          <p>Wawancara: 13 Jun</p>
+          <p>Pengumuman: 17 Jun</p>
+          <p>Daftar Ulang: 18 – 27 Jun</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Biaya -->
+  <section id="biaya" class="py-16 bg-teal-600 dark:bg-teal-900 text-white relative">
+    <div class="max-w-4xl mx-auto text-center px-4">
+      <h3 class="text-3xl font-bold mb-6" data-aos="fade-down">Biaya</h3>
+      <div class="flex justify-center space-x-6">
+        <button class="px-6 py-3 bg-yellow-400 text-black font-bold rounded-lg hover:bg-yellow-500 transition">Laki-laki</button>
+        <button class="px-6 py-3 bg-yellow-400 text-black font-bold rounded-lg hover:bg-yellow-500 transition">Perempuan</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="kontak" class="py-8 bg-gray-900 text-gray-200 text-center dark:bg-black">
+    <p>© 2026 SMK Muhammadiyah 2 Cileungsi | Kontak: (021) xxxx xxxx</p>
+  </footer>
+
+  <!-- AOS Animation -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+
+    // Dark mode toggle
+    const toggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+
+    toggle.addEventListener('click', () => {
+      if (html.classList.contains('dark')) {
+        html.classList.remove('dark');
+        toggle.textContent = '🌙';
+      } else {
+        html.classList.add('dark');
+        toggle.textContent = '☀️';
+      }
+    });
+  </script>
+</body>
+</html>
